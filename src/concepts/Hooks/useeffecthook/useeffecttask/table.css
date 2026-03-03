@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+table,thead,tbody,tr,td,th{
+    border-collapse: collapse;
+    border: 1px solid black;
+}
+td{
+    padding: 10px;
+}
